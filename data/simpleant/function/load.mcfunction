@@ -1,6 +1,6 @@
 ## ------ Simple ants Datapack ------ ##
 # Minimum Minecraft version: 1.21.11
-# datapack version: release 1.1.1
+# datapack version: release 1.1.2
 # resourcepack version: v1.2
 # 
 # scoreboard version: 2
