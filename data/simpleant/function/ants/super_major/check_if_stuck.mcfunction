@@ -1,14 +1,14 @@
 # tp to queen if near
 $execute if data entity @s {Pos:$(previous_pos)} \
-    if entity @n[type=spider,tag=simpleant.ant_queen_hitbox,nbt={data:{ant_colony_id:$(ant_colony_id)}},distance=..6] \ 
+    if entity @n[type=spider,tag=simpleant.ant_queen_hitbox,nbt={data:{ant_colony_id:$(ant_colony_id)}},distance=..8] \ 
         run tp @s $(queen_pos_x) $(queen_pos_y) $(queen_pos_z) 0 0
 
 # kill if queen not near
 #$execute if data entity @s {Pos:$(previous_pos)} \
-    unless entity @n[type=spider,tag=simpleant.ant_queen_hitbox,nbt={data:{ant_colony_id:$(ant_colony_id)}},distance=..6] \ 
+    unless entity @n[type=spider,tag=simpleant.ant_queen_hitbox,nbt={data:{ant_colony_id:$(ant_colony_id)}},distance=..8] \ 
         run say too far ho well
 $execute if data entity @s {Pos:$(previous_pos)} \
-    unless entity @n[type=spider,tag=simpleant.ant_queen_hitbox,nbt={data:{ant_colony_id:$(ant_colony_id)}},distance=..6] \ 
+    unless entity @n[type=spider,tag=simpleant.ant_queen_hitbox,nbt={data:{ant_colony_id:$(ant_colony_id)}},distance=..8] \ 
         run return run kill @s
 
 #fix model

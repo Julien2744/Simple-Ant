@@ -3,7 +3,7 @@
     "description": "[r1.1.1-mc26.3] Datapack that add ants to your world !",
     "pack_format": 121,
     "min_format": [94,1],
-    "max_format": [121,0]
+    "max_format": 999
   },
   "overlays": {
     "entries": [

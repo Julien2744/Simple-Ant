@@ -43,7 +43,7 @@ execute if entity @s[tag=simpleant.full_filled] \
        on vehicle run function simpleant:ants/queen/start_worker_search with entity @s data
 
 # check if queen is stuck because of terrible spider pathfinding
-execute on vehicle unless block ~ ~1 ~ #air run function simpleant:ants/queen/check_if_stuck with entity @s data
+execute on vehicle run function simpleant:ants/queen/check_if_stuck with entity @s data
 
 # if queen ant can die of starvation
 execute if score #simpleant.config simpleant.config.can_starve matches 0 run return 0
