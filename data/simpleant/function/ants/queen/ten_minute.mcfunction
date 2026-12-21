@@ -35,9 +35,6 @@ execute if score @s simpleant.queen.worker_count >= #simpleant.config simpleant.
         on vehicle run function simpleant:ants/queen/buff_colony with entity @s data
 
 # check if max nutriton
-# we doesn't check if queen has the tag (simpleant.full_filled) here in case there is new a ant that appear
-execute if score @s simpleant.queen.nutrition >= #simpleant.config simpleant.config.max_nutrition \
-        on vehicle run function simpleant:ants/queen/stop_worker_search with entity @s data
 execute if entity @s[tag=simpleant.full_filled] \
     if score @s simpleant.queen.nutrition < #simpleant.config simpleant.config.max_nutrition \
        on vehicle run function simpleant:ants/queen/start_worker_search with entity @s data
